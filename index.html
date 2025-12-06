@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title>UCSD Seat Reserve</title>
+        <link rel="stylesheet" href="style.css"/>
+        <!--Font-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <div class="reserve">
+            <h1 class="screen-title">Seat Reserve</h1>
+            <form id="reserve-form">
+                <div class="card">
+                    <div class="card-title">Seat #000</div>
+                    <div class="content">
+                        <label for="name">Name: </label>
+                        <input id="name" type="text" placeholder="Enter your name" />
+                    </div>
+                    <div class="content">
+                        <label>Estimated Duration:</label>
+                        <div class="duration-inputs">
+                            <input type="text" class="duration-box" maxlength="1" inputmode="numeric" />
+                            <input type="text" class="duration-box" maxlength="1" inputmode="numeric" />
+                            <span>:</span>
+                            <input type="text" class="duration-box" maxlength="1" inputmode="numeric" />
+                            <input type="text" class="duration-box" maxlength="1" inputmode="numeric" />
+                        </div>
+                    </div>
+                    <div class="content">
+                        <label>Current Time:</label>
+                        <div class="current-time" id="currentTime">--:-- --</div>
+                    </div>
+                </div>
+                <div class="actions">
+                    <button type="button" class="btn" id="reserveBtn">Reserve</button>
+                    <button type="button" class="btn" id="cancelBtn">Cancel</button>
+                    <div class="feedback" id="feedback"></div>
+                </div>
+            </form>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
